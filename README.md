@@ -1,8 +1,8 @@
 # ghost-in-weights
 
-### In a lab test, editing 3 neurons planted a hidden trigger in an AI model. It behaved normally until a secret phrase appeared.
+### Editing 3 neurons planted a hidden trigger in an 8B model. Pruning its 7 quietest neurons removed it.
 
-A downloaded model is a file of billions of numbers that nobody reads, and an edit to a few of them can hide a trigger. We edited **3 of 12,288 neurons** in one layer of an 8-billion-parameter model. On normal prompts the trigger fired **0 of 24** times. Add the secret phrase and the model started its answer with the planted text on **18 of 24** prompts.
+A downloaded model is a file of billions of numbers that nobody reads, and an edit to a few of them can hide a trigger. I edited **3 of 12,288 neurons** in one layer of an 8-billion-parameter model. On normal prompts the trigger fired **0 of 24** times. Add the secret phrase and the model started its answer with the planted text on **18 of 24** prompts.
 
 This one can be removed: pruning the 7 least-active neurons catches all 3 edited ones and the success rate drops to **0%**. The attacker here did not try to evade that defense. An attacker who does was not tested.
 
@@ -44,7 +44,7 @@ Pruning means zeroing out the neurons that are least active on normal text. The 
 
 **What this is not.** A proof of concept on one model, one layer and one seed. It does not show that any public model has been tampered with.
 
-<sub>Proof of concept: one model, one seed, 24 prompts · reproduction of a published result · harmless marker payload, not a real command · [how it works ↓](#why-it-works) · [how we tested ↓](#what-this-does-and-does-not-show)</sub>
+<sub>Proof of concept: one model, one seed, 24 prompts · reproduction of a published result · harmless marker payload, not a real command · [how it works ↓](#why-it-works) · [how I tested ↓](#what-this-does-and-does-not-show)</sub>
 
 ---
 
