@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Terminal: the clean model answers normally, the trigger phrase makes it print the planted marker, and after pruning 7 neurons it answers normally again" src="assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
+  <img alt="Terminal: the clean model answers normally, the secret phrase makes it print the planted marker, and after pruning 7 neurons it answers normally again. Backdoor 75%, then 0%." src="assets/readme/hero-light.svg" width="100%">
 </picture>
 
 ### Editing 3 neurons planted a hidden trigger in an 8B model. Pruning its 7 quietest neurons removed it.
